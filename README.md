@@ -13,6 +13,13 @@ A self-contained HTML file that:
 - Includes scenario-based quizzes testing understanding (not memorization)
 - Defines every technical term with inline glossary tooltips
 
+Here's an output on Attention Is All You Need paper:
+
+<img width="2299" height="1247" alt="image" src="https://github.com/user-attachments/assets/5a1deada-8804-4656-924b-d43cfa629e0a" />
+<img width="1932" height="1175" alt="image" src="https://github.com/user-attachments/assets/ab67778a-a864-433c-b90b-8811a67b2449" />
+<img width="1445" height="713" alt="image" src="https://github.com/user-attachments/assets/fb7981fb-71e5-492c-9528-27c746c64490" />
+![Uploading image.png…]()
+
 ## Who It's For
 
 Curious people who want to understand the actual papers behind AI headlines — business professionals, writers, students, and anyone who finds academic papers intimidating but wants to go deeper than blog summaries.
