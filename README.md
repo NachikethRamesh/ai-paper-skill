@@ -2,6 +2,8 @@
 
 A Claude Code skill purpose-built for AI research papers. It reads dense academic PDFs (arXiv, conference proceedings, etc.) and produces beautiful, interactive single-page HTML lessons that make the paper's ideas accessible to non-technical readers — with scholarly typography, equation breakdowns, research timelines, and paper-specific visualizations.
 
+For Codex ai-paper-skill, check out: https://github.com/NachikethRamesh/ai-paper-skill-codex
+
 ## What It Produces
 
 A self-contained HTML file that:
