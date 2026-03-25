@@ -19,7 +19,7 @@ Curious people who want to understand the actual papers behind AI headlines — 
 
 ## How to Use
 
-First of all, paste this in .claude/skills folder
+First of all, paste this in .claude/skills folder.
 
 1. Provide an AI research paper (PDF)
 2. The skill reads and analyzes the paper
