@@ -13,12 +13,12 @@ A self-contained HTML file that:
 - Includes scenario-based quizzes testing understanding (not memorization)
 - Defines every technical term with inline glossary tooltips
 
-Here's an output on Attention Is All You Need paper:
+Here's an output explaining Attention Is All You Need paper:
 
+<img width="2879" height="1474" alt="Screenshot 2026-03-25 152722" src="https://github.com/user-attachments/assets/82589179-a045-47fb-8de1-64187b9f68a5" />
 <img width="2299" height="1247" alt="image" src="https://github.com/user-attachments/assets/5a1deada-8804-4656-924b-d43cfa629e0a" />
 <img width="1932" height="1175" alt="image" src="https://github.com/user-attachments/assets/ab67778a-a864-433c-b90b-8811a67b2449" />
 <img width="1445" height="713" alt="image" src="https://github.com/user-attachments/assets/fb7981fb-71e5-492c-9528-27c746c64490" />
-![Uploading image.png…]()
 
 ## Who It's For
 
